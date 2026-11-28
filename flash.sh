@@ -28,7 +28,12 @@ flash() {
   local f
   f=$(find "$dir" -name "*_$1 *.uf2" -o -name "*_$1-*.uf2" | head -1)
   [ -n "$f" ] || { echo "No $1 firmware in build:"; find "$dir" -name '*.uf2'; exit 1; }
-  echo "Plug in the $1 half and enter bootloader (double-tap reset, or &bootloader key)..."
+  if [ "$1" = right ]; then
+    # The Nav+Sym+Shift bootloader key lives on the left half: using it here would flash right firmware onto the left.
+    echo "Plug in the right half and double-tap ITS reset button (not the bootloader key: that one resets the left)..."
+  else
+    echo "Plug in the left half and enter bootloader (double-tap reset, or Nav+Sym+Left Shift)..."
+  fi
   until [ -f "$vol/INFO_UF2.TXT" ]; do sleep 1; done
   sleep 1 # a just-mounted drive can refuse writes for a moment
   # Success = the board reboots and the drive disappears. cp itself may error
