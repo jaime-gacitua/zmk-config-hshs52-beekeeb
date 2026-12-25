@@ -31,7 +31,7 @@ layers:
   - {t: C, h: ⌘C}
   - {t: V, h: ⌘V}
   - B
-  - {t: '`', h: Numpad}
+  - '`'
   - /
   - N
   - M
@@ -42,7 +42,7 @@ layers:
   - VOL DN
   - VOL UP
   - {t: PP, h: System}
-  - '&key_repeat'
+  - {t: '&key_repeat', h: Fn}
   - {t: ESC, h: Mouse}
   - {t: ⇧, h: sticky}
   - {t: BSPC, h: Navi}
@@ -424,31 +424,42 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Numpad:
+  Fn:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - /
-  - '7'
-  - '8'
-  - '9'
-  - '-'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - ⇧
-  - ⌃
-  - ⌥
-  - ⌘
-  - Hyper
-  - '*'
-  - '4'
-  - '5'
-  - '6'
-  - +
-  - '='
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F12
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - F11
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -456,23 +467,12 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - ','
-  - '0'
-  - '1'
-  - '2'
-  - '3'
-  - .
-  - ENTER
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '0'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
